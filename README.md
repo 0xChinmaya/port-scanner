@@ -18,7 +18,7 @@ A simple command-line TCP port scanner written in Python using the `socket` modu
 Run the script:
 
 ```bash
-python3 port_scanner.py
+python3 scanner.py
 You’ll be prompted to enter the target IP:
 
 Enter the target IP: 192.168.1.1
